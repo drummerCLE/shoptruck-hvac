@@ -2,34 +2,241 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>ShopTruck HVAC</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <link rel="icon" href="/shoptruck-hvac/favicon.ico"/></head>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopTruck HVAC — quoting and dispatch for Northeast Ohio shops</title>
+    <meta name="description" content="ShopTruck HVAC helps Cleveland-area shops quote Good, Better, and Best at the kitchen table, dispatch no-heat calls, and keep techs working in the basement." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
   <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/shoptruck-hvac/_expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js" defer></script><script src="/shoptruck-hvac/_expo/static/js/web/__common-70fd3fd06791e126de552573c0243f00.js" defer></script><script src="/shoptruck-hvac/_expo/static/js/web/entry-3a478c9555a19025452fa78105f09b7c.js" defer></script>
-</body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="./">ShopTruck <span>HVAC</span></a>
+        <nav class="nav" aria-label="Page">
+          <a href="#demo">Demo</a>
+          <a href="#product">Product</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn-primary" href="app/">Try the live demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="kicker">For HVAC shops in Northeast Ohio</p>
+            <h1>Quote the replacement at the kitchen table. Close more of them.</h1>
+            <p class="lede">ShopTruck is quoting, dispatch, and the truck-side job for shops running 3 to 20 trucks. Built around how Cleveland shops actually sell furnaces, air conditioners, and heat pumps.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="app/">Try the live demo</a>
+              <a class="btn btn-ghost" href="#pricing">See pricing</a>
+            </div>
+            <p class="fine">No long contract. Office users are included. The demo is sample data from two fictional Cleveland shops.</p>
+          </div>
+          <figure class="shot">
+            <img src="screenshots/proposal-builder.png" alt="Good, Better, and Best proposal for a Cleveland cooling replacement, with monthly estimates." />
+            <figcaption>A Good / Better / Best quote, with a monthly estimate the homeowner can see.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="demo">
+        <div class="wrap">
+          <div class="demo-panel">
+            <div>
+              <h2>Try the live demo</h2>
+              <p>Open the app, enter a company code, and tap a person. There is no password. Nothing here is a real customer, and the demo card is not charged.</p>
+              <div class="actions">
+                <a class="btn btn-primary" href="app/">Open the demo</a>
+              </div>
+            </div>
+            <div class="code-card">
+              <strong>DRUMMER</strong>
+              <span>Drummer Heating &amp; Cooling, near west side. Start as Kyle Drummer (owner) or Aisha Rahman (technician).</span>
+            </div>
+            <div class="code-card">
+              <strong>LAKE</strong>
+              <span>Lakeshore Comfort Co., Euclid and the east side. A separate shop, with its own customers, prices, and trucks.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="product">
+        <div class="wrap">
+          <h2>What the shop actually uses</h2>
+          <p class="intro">The work that wins a replacement and the work that gets a no-heat call covered before dark. Not a second system the office has to babysit.</p>
+
+          <article class="feature">
+            <div>
+              <h3>Good, Better, and Best at the table</h3>
+              <p>The tech builds three options from your price book, shows a financing estimate, and takes the signature on the phone. Accepting the quote puts the install on the board.</p>
+              <ul>
+                <li>Prices are snapshotted on the quote, so a later book change does not rewrite it.</li>
+                <li>Monthly figure is a plain amortization estimate, for the conversation. ShopTruck does not lend money.</li>
+                <li>The signed option can be printed from the browser.</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <img src="screenshots/proposal-builder.png" alt="Three proposal tiers side by side, with the Better option recommended." loading="lazy" />
+              <figcaption>Better is marked as the option the shop recommends.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature reverse">
+            <div>
+              <h3>A dispatch board that treats no-heat as no-heat</h3>
+              <p>Today’s calls, who is available, who is en route, and who is already on a job. A no-heat flag stays red until somebody owns it.</p>
+              <ul>
+                <li>Assign a truck from the call, without a second screen.</li>
+                <li>Office sees the day. Techs see only their own jobs.</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <img src="screenshots/dispatch-board.png" alt="Office dispatch board with a no-heat call and technician status for three trucks." loading="lazy" />
+              <figcaption>Drummer Heating’s board on a December morning.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature">
+            <div>
+              <h3>A tech app that still works in the basement</h3>
+              <p>Customer, map, equipment nameplate, tune-up checklist, and notes. If the phone loses signal, the job stays on the device and syncs when the tech is back outside.</p>
+            </div>
+            <figure class="shot">
+              <img src="screenshots/tech-job-phone-top.png" alt="Technician job screen for a fall furnace tune-up, with a large Complete job button." loading="lazy" />
+              <figcaption>Large buttons. Readable in a bright basement.</figcaption>
+            </figure>
+          </article>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Your price book</h3>
+              <p>Furnaces, air conditioners, heat pumps, water heaters, labor, and add-ons. The owner edits prices. Old quotes keep the numbers they were written with.</p>
+            </article>
+            <article class="card">
+              <h3>Maintenance memberships</h3>
+              <p>Comfort Club and Priority Heat, with the next spring and fall tune-up on the office list. Overdue visits stay visible.</p>
+            </article>
+            <article class="card">
+              <h3>Invoices</h3>
+              <p>A sold proposal becomes an invoice. Mark it paid when the card goes through. In the demo, that charge is pretend.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="switch" style="padding-top: 0">
+        <div class="wrap">
+          <h2>Why switch</h2>
+          <p class="intro">Large field-service platforms are built for companies with an implementation team. ShopTruck is built for a Cleveland shop that wants to quote this week.</p>
+          <div class="compare">
+            <div class="compare-row">
+              <p class="topic">Price</p>
+              <p><span class="who">Typical large platform</span><br />Pricing is usually a custom quote.</p>
+              <p><span class="who">ShopTruck</span><br />The two plans are published on this page.</p>
+            </div>
+            <div class="compare-row">
+              <p class="topic">Contract</p>
+              <p><span class="who">Typical large platform</span><br />Many shops get asked for a long commitment before they can leave.</p>
+              <p><span class="who">ShopTruck</span><br />No long contract. Annual billing is a lower monthly rate. Month-to-month is available.</p>
+            </div>
+            <div class="compare-row">
+              <p class="topic">Setup</p>
+              <p><span class="who">Typical large platform</span><br />Rollouts are often measured in months.</p>
+              <p><span class="who">ShopTruck</span><br />A shop should be quoting in days, not waiting on a months-long implementation.</p>
+            </div>
+            <div class="compare-row">
+              <p class="topic">Proposals</p>
+              <p><span class="who">Typical large platform</span><br />A three-option quote is often a separate module.</p>
+              <p><span class="who">ShopTruck</span><br />Good / Better / Best, with a financing estimate and on-screen signature, is included.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing" style="padding-top: 0">
+        <div class="wrap">
+          <h2>Simple pricing</h2>
+          <p class="intro">Per company. Unlimited office users on both plans. Cancel when you want. No per-quote fee.</p>
+          <div class="prices">
+            <article class="price featured">
+              <p class="kicker">Shop</p>
+              <h3>Up to 8 technicians</h3>
+              <p class="amount">$199<small>/mo</small></p>
+              <p>Billed annually.</p>
+              <p class="alt">Or $249 a month, month-to-month.</p>
+              <ul>
+                <li>Quoting, dispatch, tech app, price book, memberships, invoices</li>
+                <li>Unlimited office users</li>
+                <li>No long contract</li>
+              </ul>
+            </article>
+            <article class="price">
+              <p class="kicker">Fleet</p>
+              <h3>Up to 20 technicians</h3>
+              <p class="amount">$349<small>/mo</small></p>
+              <p>Billed annually.</p>
+              <p class="alt">Or $399 a month, month-to-month.</p>
+              <ul>
+                <li>Everything in Shop, for a larger crew</li>
+                <li>Unlimited office users</li>
+                <li>No long contract</li>
+              </ul>
+            </article>
+          </div>
+          <p class="note">Annual billing is the monthly rate paid for the year. Month-to-month is the higher rate, and you can stop. The live demo is free and uses sample data.</p>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" style="padding-top: 0">
+        <div class="wrap">
+          <h2>Questions shops ask</h2>
+          <details>
+            <summary>Who is this for?</summary>
+            <p>HVAC contractors in Northeast Ohio with about 3 to 20 trucks. The first shops we are talking to are in Cuyahoga County and the nearby suburbs.</p>
+          </details>
+          <details>
+            <summary>Is the live demo using real customers?</summary>
+            <p>No. Drummer Heating &amp; Cooling and Lakeshore Comfort Co. are sample companies. The card payment in the demo does not charge anyone.</p>
+          </details>
+          <details>
+            <summary>Do technicians need a signal in the basement?</summary>
+            <p>No. The job, checklist, and notes stay on the phone and sync when the signal is back. In the public demo, that sync is simulated on the device.</p>
+          </details>
+          <details>
+            <summary>Do I have to sign for a year?</summary>
+            <p>No. Annual billing is optional and costs less per month. Month-to-month is on the pricing section. There is no long contract.</p>
+          </details>
+          <details>
+            <summary>How many people in the office can use it?</summary>
+            <p>Office users are unlimited on Shop and Fleet. The plan limit is the number of technicians.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>See it on your own price book.</h2>
+              <p>Tell us the shop name, how many trucks you run, and whether you want a walkthrough. Or open the demo now and click through a no-heat morning.</p>
+              <p class="todo">TODO: replace todo@example.com with Kyle’s real address before this page is used for outreach.</p>
+            </div>
+            <a class="btn btn-primary" href="mailto:todo@example.com?subject=ShopTruck%20HVAC%20demo">Request a demo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>ShopTruck HVAC. Quoting and dispatch for Northeast Ohio shops.</p>
+        <p><a href="app/">Live demo</a> · <a href="#pricing">Pricing</a></p>
+      </div>
+    </footer>
+  </body>
 </html>

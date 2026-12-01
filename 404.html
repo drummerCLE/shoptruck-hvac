@@ -2,34 +2,37 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>ShopTruck HVAC</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — ShopTruck HVAC</title>
+    <script>
+      (function () {
+        var path = location.pathname;
+        var appRoot = "/shoptruck-hvac/app";
+        if (path === appRoot || path.indexOf(appRoot + "/") === 0) {
+          try {
+            sessionStorage.setItem("shoptruck-spa-path", path + location.search + location.hash);
+          } catch (e) {}
+          location.replace(appRoot + "/");
+        }
+      })();
+    </script>
+    <style>
+      body { margin: 0; background: #f3f0e8; color: #14202b; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
+      h1 { font-size: 2rem; line-height: 1.15; }
+      p { font-size: 1.1rem; line-height: 1.5; }
+      a { display: inline-flex; min-height: 52px; align-items: center; margin-right: 12px; font-weight: 800; color: #0e2f44; }
     </style>
-  <link rel="icon" href="/shoptruck-hvac/favicon.ico"/></head>
-
+  </head>
   <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/shoptruck-hvac/_expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js" defer></script><script src="/shoptruck-hvac/_expo/static/js/web/__common-70fd3fd06791e126de552573c0243f00.js" defer></script><script src="/shoptruck-hvac/_expo/static/js/web/entry-3a478c9555a19025452fa78105f09b7c.js" defer></script>
-</body>
+    <main>
+      <p style="font-weight: 800; letter-spacing: 0.08em; color: #c2410c; text-transform: uppercase; font-size: 0.8rem;">ShopTruck HVAC</p>
+      <h1>That page is not on the site.</h1>
+      <p>The address does not match the marketing page or the demo app.</p>
+      <p>
+        <a href="/shoptruck-hvac/">Back to the homepage</a>
+        <a href="/shoptruck-hvac/app/">Open the live demo</a>
+      </p>
+    </main>
+  </body>
 </html>
